@@ -1,0 +1,451 @@
+﻿规则编号,规则名称,表名,源表行号,主键,证据
+R01,订单客户编号为空,orders,51,O202608290#1,customer_id=''
+R01,订单客户编号为空,orders,60,O202515633#1,customer_id=''
+R01,订单客户编号为空,orders,73,O202616477#1,customer_id=''
+R01,订单客户编号为空,orders,74,O202603962#1,customer_id=''
+R01,订单客户编号为空,orders,76,O202504386#1,customer_id=''
+R01,订单客户编号为空,orders,77,O202510279#1,customer_id=''
+R01,订单客户编号为空,orders,110,O202515409#2,customer_id=''
+R01,订单客户编号为空,orders,123,O202515813#2,customer_id=''
+R01,订单客户编号为空,orders,186,O202612787#2,customer_id=''
+R01,订单客户编号为空,orders,196,O202508976#1,customer_id=''
+R01,订单客户编号为空,orders,209,O202602482#3,customer_id=''
+R01,订单客户编号为空,orders,210,O202510778#1,customer_id=''
+R01,订单客户编号为空,orders,266,O202508548#1,customer_id=''
+R01,订单客户编号为空,orders,280,O202606935#1,customer_id=''
+R01,订单客户编号为空,orders,354,O202600236#1,customer_id=''
+R01,订单客户编号为空,orders,396,O202506545#2,customer_id=''
+R01,订单客户编号为空,orders,422,O202501870#1,customer_id=''
+R01,订单客户编号为空,orders,466,O202508631#1,customer_id=''
+R01,订单客户编号为空,orders,467,O202505750#3,customer_id=''
+R01,订单客户编号为空,orders,562,O202510279#2,customer_id=''
+R01,订单客户编号为空,orders,600,O202605465#2,customer_id=''
+R01,订单客户编号为空,orders,603,O202503675#1,customer_id=''
+R01,订单客户编号为空,orders,612,O202616862#1,customer_id=''
+R01,订单客户编号为空,orders,629,O202615929#1,customer_id=''
+R01,订单客户编号为空,orders,668,O202603771#1,customer_id=''
+R01,订单客户编号为空,orders,699,O202505866#2,customer_id=''
+R01,订单客户编号为空,orders,700,O202613524#1,customer_id=''
+R01,订单客户编号为空,orders,712,O202516242#1,customer_id=''
+R01,订单客户编号为空,orders,722,O202613507#1,customer_id=''
+R01,订单客户编号为空,orders,746,O202616530#1,customer_id=''
+R02,订单成本金额为空,orders,37,O202503082#1,cost_amount=''
+R02,订单成本金额为空,orders,45,O202507280#1,cost_amount=''
+R02,订单成本金额为空,orders,89,O202501914#1,cost_amount=''
+R02,订单成本金额为空,orders,90,O202612664#1,cost_amount=''
+R02,订单成本金额为空,orders,163,O202608136#1,cost_amount=''
+R02,订单成本金额为空,orders,189,O202606581#1,cost_amount=''
+R02,订单成本金额为空,orders,249,O202614999#1,cost_amount=''
+R02,订单成本金额为空,orders,259,O202614876#1,cost_amount=''
+R02,订单成本金额为空,orders,267,O202516130#1,cost_amount=''
+R02,订单成本金额为空,orders,341,O202600458#2,cost_amount=''
+R02,订单成本金额为空,orders,351,O202506254#1,cost_amount=''
+R02,订单成本金额为空,orders,355,O202617010#1,cost_amount=''
+R02,订单成本金额为空,orders,392,O202503348#1,cost_amount=''
+R02,订单成本金额为空,orders,426,O202512898#1,cost_amount=''
+R02,订单成本金额为空,orders,430,O202600099#1,cost_amount=''
+R02,订单成本金额为空,orders,500,O202509596#1,cost_amount=''
+R02,订单成本金额为空,orders,502,O202605736#1,cost_amount=''
+R02,订单成本金额为空,orders,519,O202504030#1,cost_amount=''
+R02,订单成本金额为空,orders,542,O202603833#1,cost_amount=''
+R02,订单成本金额为空,orders,547,O202615290#1,cost_amount=''
+R02,订单成本金额为空,orders,557,O202606244#2,cost_amount=''
+R02,订单成本金额为空,orders,564,O202612909#1,cost_amount=''
+R02,订单成本金额为空,orders,573,O202701531#1,cost_amount=''
+R02,订单成本金额为空,orders,580,O202513217#2,cost_amount=''
+R02,订单成本金额为空,orders,615,O202616971#1,cost_amount=''
+R02,订单成本金额为空,orders,655,O202502626#1,cost_amount=''
+R02,订单成本金额为空,orders,657,O202502898#1,cost_amount=''
+R02,订单成本金额为空,orders,695,O202609483#1,cost_amount=''
+R02,订单成本金额为空,orders,703,O202517285#1,cost_amount=''
+R02,订单成本金额为空,orders,713,O202611574#1,cost_amount=''
+R03,客户邮箱为空,customers,4,C00003,email=''
+R03,客户邮箱为空,customers,8,C00007,email=''
+R03,客户邮箱为空,customers,10,C00009,email=''
+R03,客户邮箱为空,customers,11,C00010,email=''
+R03,客户邮箱为空,customers,15,C00014,email=''
+R03,客户邮箱为空,customers,17,C00016,email=''
+R03,客户邮箱为空,customers,20,C00019,email=''
+R03,客户邮箱为空,customers,24,C00023,email=''
+R03,客户邮箱为空,customers,28,C00027,email=''
+R03,客户邮箱为空,customers,31,C00030,email=''
+R03,客户邮箱为空,customers,34,C00033,email=''
+R03,客户邮箱为空,customers,37,C00036,email=''
+R03,客户邮箱为空,customers,39,C00038,email=''
+R03,客户邮箱为空,customers,43,C00042,email=''
+R03,客户邮箱为空,customers,46,C00045,email=''
+R03,客户邮箱为空,customers,47,C00046,email=''
+R03,客户邮箱为空,customers,48,C00047,email=''
+R03,客户邮箱为空,customers,50,C00049,email=''
+R03,客户邮箱为空,customers,51,C00050,email=''
+R03,客户邮箱为空,customers,52,C00051,email=''
+R03,客户邮箱为空,customers,54,C00053,email=''
+R03,客户邮箱为空,customers,56,C00055,email=''
+R03,客户邮箱为空,customers,58,C00057,email=''
+R03,客户邮箱为空,customers,60,C00059,email=''
+R03,客户邮箱为空,customers,61,C00060,email=''
+R03,客户邮箱为空,customers,62,C00061,email=''
+R03,客户邮箱为空,customers,68,C00067,email=''
+R03,客户邮箱为空,customers,71,C00070,email=''
+R03,客户邮箱为空,customers,74,C00073,email=''
+R03,客户邮箱为空,customers,77,C00076,email=''
+R04,订单行主键重复（多余行）,orders,1443,O202505483#2,整行重复
+R04,订单行主键重复（多余行）,orders,1842,O202614406#1,整行重复
+R04,订单行主键重复（多余行）,orders,2064,O202509619#1,整行重复
+R04,订单行主键重复（多余行）,orders,2179,O202502440#2,整行重复
+R04,订单行主键重复（多余行）,orders,2887,O202602713#1,整行重复
+R04,订单行主键重复（多余行）,orders,3294,O202605171#2,整行重复
+R04,订单行主键重复（多余行）,orders,3886,O202616828#2,整行重复
+R04,订单行主键重复（多余行）,orders,4192,O202602738#1,整行重复
+R04,订单行主键重复（多余行）,orders,4937,O202612592#1,整行重复
+R04,订单行主键重复（多余行）,orders,5619,O202609505#2,整行重复
+R04,订单行主键重复（多余行）,orders,5943,O202607314#2,整行重复
+R04,订单行主键重复（多余行）,orders,6016,O202615412#2,整行重复
+R04,订单行主键重复（多余行）,orders,6664,O202510379#1,整行重复
+R04,订单行主键重复（多余行）,orders,6665,O202614089#1,整行重复
+R04,订单行主键重复（多余行）,orders,6782,O202617802#1,整行重复
+R04,订单行主键重复（多余行）,orders,6978,O202610006#1,整行重复
+R04,订单行主键重复（多余行）,orders,7290,O202515964#1,整行重复
+R04,订单行主键重复（多余行）,orders,7406,O202511152#1,整行重复
+R04,订单行主键重复（多余行）,orders,7422,O202615987#1,整行重复
+R04,订单行主键重复（多余行）,orders,7707,O202505018#1,整行重复
+R04,订单行主键重复（多余行）,orders,7855,O202510244#1,整行重复
+R04,订单行主键重复（多余行）,orders,7968,O202505905#1,整行重复
+R04,订单行主键重复（多余行）,orders,8075,O202613426#2,整行重复
+R04,订单行主键重复（多余行）,orders,8295,O202614616#1,整行重复
+R04,订单行主键重复（多余行）,orders,8523,O202608527#1,整行重复
+R04,订单行主键重复（多余行）,orders,8910,O202510278#1,整行重复
+R04,订单行主键重复（多余行）,orders,8982,O202611380#1,整行重复
+R04,订单行主键重复（多余行）,orders,9051,O202503657#2,整行重复
+R04,订单行主键重复（多余行）,orders,9121,O202502367#1,整行重复
+R04,订单行主键重复（多余行）,orders,9226,O202500358#1,整行重复
+R06,订单日期非ISO格式,orders,23,O202612086#3,order_date=2026/08/22
+R06,订单日期非ISO格式,orders,54,O202602018#1,order_date=2026年07月18日
+R06,订单日期非ISO格式,orders,69,O202616022#3,order_date=2026/03/18
+R06,订单日期非ISO格式,orders,105,O202503024#1,order_date=2025.04.16
+R06,订单日期非ISO格式,orders,116,O202500290#1,order_date=2025/02/21
+R06,订单日期非ISO格式,orders,132,O202502440#2,order_date=2025.05.17
+R06,订单日期非ISO格式,orders,135,O202507612#3,order_date=2025/06/14
+R06,订单日期非ISO格式,orders,147,O202614682#1,order_date=06/07/2026
+R06,订单日期非ISO格式,orders,195,O202613307#2,order_date=2026.04.15
+R06,订单日期非ISO格式,orders,200,O202602067#1,order_date=2026年11月01日
+R06,订单日期非ISO格式,orders,206,O202516972#1,order_date=2025/06/20
+R06,订单日期非ISO格式,orders,228,O202512094#1,order_date=2025年09月17日
+R06,订单日期非ISO格式,orders,318,O202613834#2,order_date=2026.02.18
+R06,订单日期非ISO格式,orders,325,O202515610#1,order_date=2025/10/07
+R06,订单日期非ISO格式,orders,374,O202715497#1,order_date=2027.06.16
+R06,订单日期非ISO格式,orders,453,O202609872#3,order_date=2026年09月04日
+R06,订单日期非ISO格式,orders,509,O202605143#1,order_date=2026.07.28
+R06,订单日期非ISO格式,orders,526,O202615694#2,order_date=2026/10/24
+R06,订单日期非ISO格式,orders,556,O202514469#1,order_date=2025.10.26
+R06,订单日期非ISO格式,orders,601,O202603714#1,order_date=2026.06.16
+R06,订单日期非ISO格式,orders,612,O202616862#1,order_date=06/07/2026
+R06,订单日期非ISO格式,orders,629,O202615929#1,order_date=2026/04/10
+R06,订单日期非ISO格式,orders,654,O202615425#1,order_date=2026.08.25
+R06,订单日期非ISO格式,orders,740,O202508599#2,order_date=08/05/2025
+R06,订单日期非ISO格式,orders,748,O202505581#2,order_date=26/10/2025
+R06,订单日期非ISO格式,orders,764,O202605772#1,order_date=2026/11/04
+R06,订单日期非ISO格式,orders,772,O202608647#2,order_date=2026.02.18
+R06,订单日期非ISO格式,orders,795,O202600354#3,order_date=2026年11月06日
+R06,订单日期非ISO格式,orders,808,O202602411#1,order_date=2026年10月28日
+R06,订单日期非ISO格式,orders,810,O202717052#1,order_date=2027年06月09日
+R07,客户注册日期非ISO格式,customers,3,C00002,register_date=2025.12.13
+R07,客户注册日期非ISO格式,customers,5,C00004,register_date=2025/07/04
+R07,客户注册日期非ISO格式,customers,10,C00009,register_date=23/08/2024
+R07,客户注册日期非ISO格式,customers,23,C00022,register_date=2024/01/02
+R07,客户注册日期非ISO格式,customers,25,C00024,register_date=2024.03.20
+R07,客户注册日期非ISO格式,customers,32,C00031,register_date=2024年03月27日
+R07,客户注册日期非ISO格式,customers,33,C00032,register_date=2023.10.08
+R07,客户注册日期非ISO格式,customers,40,C00039,register_date=2023年07月01日
+R07,客户注册日期非ISO格式,customers,60,C00059,register_date=2024年04月13日
+R07,客户注册日期非ISO格式,customers,62,C00061,register_date=2024/11/26
+R07,客户注册日期非ISO格式,customers,70,C00069,register_date=2025/08/14
+R07,客户注册日期非ISO格式,customers,71,C00070,register_date=2026.03.28
+R07,客户注册日期非ISO格式,customers,72,C00071,register_date=2026/07/23
+R07,客户注册日期非ISO格式,customers,74,C00073,register_date=2023.04.24
+R07,客户注册日期非ISO格式,customers,77,C00076,register_date=2025/07/29
+R07,客户注册日期非ISO格式,customers,82,C00081,register_date=21/03/2024
+R07,客户注册日期非ISO格式,customers,85,C00084,register_date=2024/02/11
+R07,客户注册日期非ISO格式,customers,87,C00086,register_date=2024.10.30
+R07,客户注册日期非ISO格式,customers,93,C00092,register_date=14/07/2026
+R07,客户注册日期非ISO格式,customers,95,C00094,register_date=22/08/2026
+R07,客户注册日期非ISO格式,customers,99,C00098,register_date=2023/03/19
+R07,客户注册日期非ISO格式,customers,100,C00099,register_date=2025年03月24日
+R07,客户注册日期非ISO格式,customers,101,C00100,register_date=2024年11月01日
+R07,客户注册日期非ISO格式,customers,104,C00103,register_date=2024/09/16
+R07,客户注册日期非ISO格式,customers,106,C00105,register_date=2024/03/03
+R07,客户注册日期非ISO格式,customers,108,C00107,register_date=29/09/2024
+R07,客户注册日期非ISO格式,customers,109,C00108,register_date=23/06/2025
+R07,客户注册日期非ISO格式,customers,112,C00111,register_date=2024/09/12
+R07,客户注册日期非ISO格式,customers,120,C00119,register_date=2023.06.29
+R07,客户注册日期非ISO格式,customers,121,C00120,register_date=2026/06/24
+R09,折扣率越界,orders,118,O202507219#1,discount_rate=1.5
+R09,折扣率越界,orders,196,O202508976#1,discount_rate=1.5
+R09,折扣率越界,orders,241,O202512481#2,discount_rate=1.5
+R09,折扣率越界,orders,365,O202511373#1,discount_rate=1.5
+R09,折扣率越界,orders,482,O202604306#1,discount_rate=1.5
+R09,折扣率越界,orders,511,O202505483#2,discount_rate=1.5
+R09,折扣率越界,orders,533,O202507325#1,discount_rate=1.5
+R09,折扣率越界,orders,741,O202602429#1,discount_rate=1.5
+R09,折扣率越界,orders,773,O202603460#1,discount_rate=1.5
+R09,折扣率越界,orders,832,O202609098#1,discount_rate=1.5
+R09,折扣率越界,orders,856,O202515665#1,discount_rate=1.5
+R09,折扣率越界,orders,867,O202609097#2,discount_rate=1.5
+R09,折扣率越界,orders,1044,O202617364#1,discount_rate=1.5
+R09,折扣率越界,orders,1127,O202601839#1,discount_rate=1.5
+R09,折扣率越界,orders,1135,O202610410#1,discount_rate=1.5
+R09,折扣率越界,orders,1146,O202500756#1,discount_rate=1.5
+R09,折扣率越界,orders,1277,O202512591#1,discount_rate=1.5
+R09,折扣率越界,orders,1286,O202503768#2,discount_rate=1.5
+R09,折扣率越界,orders,1429,O202503401#2,discount_rate=1.5
+R09,折扣率越界,orders,1432,O202507849#1,discount_rate=1.5
+R09,折扣率越界,orders,1443,O202505483#2,discount_rate=1.5
+R09,折扣率越界,orders,1487,O202515364#3,discount_rate=1.5
+R09,折扣率越界,orders,1501,O202605155#2,discount_rate=1.5
+R09,折扣率越界,orders,1561,O202517197#1,discount_rate=1.5
+R09,折扣率越界,orders,1567,O202517732#1,discount_rate=1.5
+R09,折扣率越界,orders,1654,O202609877#1,discount_rate=1.5
+R09,折扣率越界,orders,1681,O202605975#2,discount_rate=1.5
+R09,折扣率越界,orders,1745,O202601520#1,discount_rate=1.5
+R09,折扣率越界,orders,1824,O202514813#1,discount_rate=1.5
+R09,折扣率越界,orders,1869,O202507837#2,discount_rate=1.5
+R10,金额勾稽不一致,orders,79,O202503109#2,pay=2078.87 期望=2496.68 差=-417.81
+R10,金额勾稽不一致,orders,86,O202608129#1,pay=999.41 期望=1030.43 差=-31.02
+R10,金额勾稽不一致,orders,169,O202513256#1,pay=5987.13 期望=5957.14 差=29.99
+R10,金额勾稽不一致,orders,210,O202510778#1,pay=7783.08 期望=6741.58 差=1041.50
+R10,金额勾稽不一致,orders,255,O202507172#3,pay=2370.26 期望=2029.36 差=340.90
+R10,金额勾稽不一致,orders,355,O202617010#1,pay=7116.05 期望=8112.12 差=-996.07
+R10,金额勾稽不一致,orders,509,O202605143#1,pay=1653.91 期望=1638.39 差=15.52
+R10,金额勾稽不一致,orders,539,O202605357#1,pay=1045.11 期望=944.53 差=100.58
+R10,金额勾稽不一致,orders,623,O202515555#1,pay=2707.47 期望=2398.57 差=308.90
+R10,金额勾稽不一致,orders,643,O202616058#1,pay=49.76 期望=44.31 差=5.45
+R10,金额勾稽不一致,orders,688,O202600425#2,pay=165.73 期望=140.10 差=25.63
+R10,金额勾稽不一致,orders,781,O202602939#1,pay=1610.31 期望=1469.27 差=141.04
+R10,金额勾稽不一致,orders,820,O202617383#1,pay=248.94 期望=285.53 差=-36.59
+R10,金额勾稽不一致,orders,834,O202513297#1,pay=855.86 期望=1007.89 差=-152.03
+R10,金额勾稽不一致,orders,862,O202508995#2,pay=11609.97 期望=11505.12 差=104.85
+R10,金额勾稽不一致,orders,933,O202604742#1,pay=1521.45 期望=1868.82 差=-347.37
+R10,金额勾稽不一致,orders,1075,O202615268#2,pay=2037.31 期望=1995.57 差=41.74
+R10,金额勾稽不一致,orders,1109,O202513049#1,pay=5504.16 期望=4730.36 差=773.80
+R10,金额勾稽不一致,orders,1144,O202510625#3,pay=2155.95 期望=2507.34 差=-351.39
+R10,金额勾稽不一致,orders,1150,O202500923#1,pay=2979.86 期望=3495.09 差=-515.23
+R10,金额勾稽不一致,orders,1202,O202505073#1,pay=5399.31 期望=4955.85 差=443.46
+R10,金额勾稽不一致,orders,1304,O202604304#1,pay=1508.48 期望=1551.15 差=-42.67
+R10,金额勾稽不一致,orders,1402,O202513724#1,pay=258.55 期望=216.61 差=41.94
+R10,金额勾稽不一致,orders,1412,O202517146#1,pay=2690.18 期望=2585.46 差=104.72
+R10,金额勾稽不一致,orders,1475,O202508482#1,pay=738.11 期望=683.19 差=54.92
+R10,金额勾稽不一致,orders,1542,O202507127#2,pay=1888.61 期望=2065.69 差=-177.08
+R10,金额勾稽不一致,orders,1669,O202517714#1,pay=1553.57 期望=1419.65 差=133.92
+R10,金额勾稽不一致,orders,1958,O202511424#1,pay=1880.11 期望=1667.60 差=212.51
+R10,金额勾稽不一致,orders,2048,O202510306#2,pay=2691.08 期望=2783.54 差=-92.46
+R10,金额勾稽不一致,orders,2212,O202504815#1,pay=2435.04 期望=2584.14 差=-149.10
+R11,客户孤儿记录,orders,178,O202502118#2,customer_id=C99999
+R11,客户孤儿记录,orders,313,O202604150#1,customer_id=C99999
+R11,客户孤儿记录,orders,517,O202602995#2,customer_id=C99999
+R11,客户孤儿记录,orders,598,O202607778#1,customer_id=C99999
+R11,客户孤儿记录,orders,681,O202608949#2,customer_id=C99999
+R11,客户孤儿记录,orders,709,O202613456#1,customer_id=C99999
+R11,客户孤儿记录,orders,784,O202604620#1,customer_id=C99999
+R11,客户孤儿记录,orders,826,O202602252#1,customer_id=C99999
+R11,客户孤儿记录,orders,900,O202610290#1,customer_id=C99999
+R11,客户孤儿记录,orders,945,O202500722#1,customer_id=C99999
+R11,客户孤儿记录,orders,962,O202514901#1,customer_id=C99999
+R11,客户孤儿记录,orders,977,O202606509#1,customer_id=C99999
+R11,客户孤儿记录,orders,1156,O202616198#1,customer_id=C99999
+R11,客户孤儿记录,orders,1216,O202614080#2,customer_id=C99999
+R11,客户孤儿记录,orders,1427,O202513133#1,customer_id=C99999
+R11,客户孤儿记录,orders,1618,O202606367#1,customer_id=C99999
+R11,客户孤儿记录,orders,1706,O202503179#1,customer_id=C99999
+R11,客户孤儿记录,orders,1874,O202506933#1,customer_id=C99999
+R11,客户孤儿记录,orders,1930,O202505075#1,customer_id=C99999
+R11,客户孤儿记录,orders,2152,O202613456#2,customer_id=C99999
+R11,客户孤儿记录,orders,2254,O202516629#2,customer_id=C99999
+R11,客户孤儿记录,orders,2430,O202509394#3,customer_id=C99999
+R11,客户孤儿记录,orders,2455,O202611170#1,customer_id=C99999
+R11,客户孤儿记录,orders,2624,O202616198#2,customer_id=C99999
+R11,客户孤儿记录,orders,2695,O202505262#2,customer_id=C99999
+R11,客户孤儿记录,orders,2835,O202510249#2,customer_id=C99999
+R11,客户孤儿记录,orders,2846,O202505741#2,customer_id=C99999
+R11,客户孤儿记录,orders,2902,O202504993#2,customer_id=C99999
+R11,客户孤儿记录,orders,3034,O202515840#1,customer_id=C99999
+R11,客户孤儿记录,orders,3105,O202613289#1,customer_id=C99999
+R12,商品孤儿记录,orders,145,O202510035#1,product_id=P9999
+R12,商品孤儿记录,orders,225,O202607121#2,product_id=P9999
+R12,商品孤儿记录,orders,249,O202614999#1,product_id=P9999
+R12,商品孤儿记录,orders,354,O202600236#1,product_id=P9999
+R12,商品孤儿记录,orders,401,O202502468#1,product_id=P9999
+R12,商品孤儿记录,orders,435,O202512396#1,product_id=P9999
+R12,商品孤儿记录,orders,487,O202516747#3,product_id=P9999
+R12,商品孤儿记录,orders,514,O202611955#2,product_id=P9999
+R12,商品孤儿记录,orders,520,O202511064#2,product_id=P9999
+R12,商品孤儿记录,orders,567,O202615489#1,product_id=P9999
+R12,商品孤儿记录,orders,581,O202508627#1,product_id=P9999
+R12,商品孤儿记录,orders,608,O202513407#1,product_id=P9999
+R12,商品孤儿记录,orders,630,O202515866#2,product_id=P9999
+R12,商品孤儿记录,orders,655,O202502626#1,product_id=P9999
+R12,商品孤儿记录,orders,831,O202603973#1,product_id=P9999
+R12,商品孤儿记录,orders,855,O202615256#1,product_id=P9999
+R12,商品孤儿记录,orders,869,O202503998#1,product_id=P9999
+R12,商品孤儿记录,orders,967,O202506547#2,product_id=P9999
+R12,商品孤儿记录,orders,1017,O202512113#1,product_id=P9999
+R12,商品孤儿记录,orders,1093,O202505968#1,product_id=P9999
+R12,商品孤儿记录,orders,1126,O202502297#1,product_id=P9999
+R12,商品孤儿记录,orders,1128,O202502506#1,product_id=P9999
+R12,商品孤儿记录,orders,1147,O202512697#2,product_id=P9999
+R12,商品孤儿记录,orders,1183,O202608320#1,product_id=P9999
+R12,商品孤儿记录,orders,1216,O202614080#2,product_id=P9999
+R12,商品孤儿记录,orders,1228,O202500545#1,product_id=P9999
+R12,商品孤儿记录,orders,1247,O202514321#1,product_id=P9999
+R12,商品孤儿记录,orders,1331,O202509149#2,product_id=P9999
+R12,商品孤儿记录,orders,1349,O202507280#2,product_id=P9999
+R12,商品孤儿记录,orders,1402,O202513724#1,product_id=P9999
+R13,未来日期,orders,146,O202708190#2,order_date=2027-06-14
+R13,未来日期,orders,374,O202715497#1,order_date=2027.06.16
+R13,未来日期,orders,412,O202703478#1,order_date=2027-06-17
+R13,未来日期,orders,480,O202709401#1,order_date=2027-06-08
+R13,未来日期,orders,573,O202701531#1,order_date=2027-06-18
+R13,未来日期,orders,729,O202710456#3,order_date=2027-06-09
+R13,未来日期,orders,810,O202717052#1,order_date=2027年06月09日
+R13,未来日期,orders,964,O202703233#1,order_date=2027-06-16
+R13,未来日期,orders,1232,O202714847#1,order_date=2027-06-14
+R13,未来日期,orders,1738,O202700601#2,order_date=2027-06-17
+R13,未来日期,orders,1798,O202700470#1,order_date=2027-06-05
+R13,未来日期,orders,1881,O202702079#1,order_date=2027-06-03
+R13,未来日期,orders,1917,O202712642#1,order_date=2027-06-14
+R13,未来日期,orders,1932,O202702354#1,order_date=2027-06-10
+R13,未来日期,orders,1974,O202715771#3,order_date=2027-06-11
+R13,未来日期,orders,2008,O202710922#1,order_date=2027-06-20
+R13,未来日期,orders,2144,O202703869#1,order_date=2027-06-14
+R13,未来日期,orders,2347,O202702962#2,order_date=2027-06-09
+R13,未来日期,orders,2369,O202700357#1,order_date=2027-06-28
+R13,未来日期,orders,2443,O202716631#1,order_date=2027-06-02
+R13,未来日期,orders,2543,O202708588#3,order_date=2027-06-02
+R13,未来日期,orders,2756,O202704552#1,order_date=2027-06-08
+R13,未来日期,orders,2771,O202708034#1,order_date=2027-06-24
+R13,未来日期,orders,2855,O202714495#1,order_date=2027-06-08
+R13,未来日期,orders,2882,O202709357#2,order_date=2027-06-12
+R13,未来日期,orders,2885,O202712064#1,order_date=2027-06-16
+R13,未来日期,orders,3006,O202716839#1,order_date=2027-06-25
+R13,未来日期,orders,3185,O202708389#1,order_date=2027-06-28
+R13,未来日期,orders,3396,O202700384#1,order_date=2027-06-01
+R13,未来日期,orders,3503,O202712463#1,order_date=2027-06-10
+R14,时间倒挂,orders,280,O202606935#1,order_date=2026-09-11 created_at=2026-09-09 12:44:00
+R14,时间倒挂,orders,471,O202600538#1,order_date=2026-08-06 created_at=2026-08-04 17:04:00
+R14,时间倒挂,orders,528,O202517949#1,order_date=2025-01-08 created_at=2025-01-06 09:55:00
+R14,时间倒挂,orders,779,O202614345#1,order_date=2026-11-14 created_at=2026-11-12 17:24:00
+R14,时间倒挂,orders,900,O202610290#1,order_date=2026-07-02 created_at=2026-06-30 16:50:00
+R14,时间倒挂,orders,920,O202602702#1,order_date=2026-05-21 created_at=2026-05-19 12:31:00
+R14,时间倒挂,orders,1020,O202514052#1,order_date=2025-09-04 created_at=2025-09-02 19:27:00
+R14,时间倒挂,orders,1064,O202612386#1,order_date=2026-02-02 created_at=2026-01-31 18:26:00
+R14,时间倒挂,orders,1089,O202509653#1,order_date=2025-02-06 created_at=2025-02-04 22:33:00
+R14,时间倒挂,orders,1441,O202503791#1,order_date=2025-01-01 created_at=2024-12-30 20:04:00
+R14,时间倒挂,orders,1444,O202613676#2,order_date=2026-07-07 created_at=2026-07-05 09:45:00
+R14,时间倒挂,orders,1473,O202609621#1,order_date=2026-05-29 created_at=2026-05-27 13:20:00
+R14,时间倒挂,orders,1575,O202607643#1,order_date=2026-10-22 created_at=2026-10-20 13:15:00
+R14,时间倒挂,orders,1919,O202611838#2,order_date=2026-09-19 created_at=2026-09-17 18:06:00
+R14,时间倒挂,orders,2039,O202614997#3,order_date=2026-04-10 created_at=2026-04-08 12:57:00
+R14,时间倒挂,orders,2151,O202502658#1,order_date=2025-02-19 created_at=2025-02-17 12:47:00
+R14,时间倒挂,orders,2281,O202609324#1,order_date=2026-10-02 created_at=2026-09-30 20:44:00
+R14,时间倒挂,orders,2291,O202617526#1,order_date=2026-02-12 created_at=2026-02-10 19:36:00
+R14,时间倒挂,orders,2310,O202606201#1,order_date=2026-01-12 created_at=2026-01-10 14:30:00
+R14,时间倒挂,orders,2403,O202512908#1,order_date=2025.06.06 created_at=2025-06-04 17:17:00
+R14,时间倒挂,orders,2512,O202604962#2,order_date=2026-05-13 created_at=2026-05-11 21:57:00
+R14,时间倒挂,orders,2519,O202502615#1,order_date=2025-07-16 created_at=2025-07-14 09:30:00
+R14,时间倒挂,orders,2612,O202511847#1,order_date=2025-09-01 created_at=2025-08-30 10:27:00
+R14,时间倒挂,orders,2749,O202606471#1,order_date=2026-06-29 created_at=2026-06-27 16:39:00
+R14,时间倒挂,orders,2756,O202704552#1,order_date=2027-06-08 created_at=2027-06-06 19:36:00
+R14,时间倒挂,orders,2829,O202502775#2,order_date=2025-02-27 created_at=2025-02-25 10:27:00
+R14,时间倒挂,orders,2864,O202601856#1,order_date=2026-02-12 created_at=2026-02-10 13:51:00
+R14,时间倒挂,orders,3103,O202611748#2,order_date=2026-06-30 created_at=2026-06-28 12:36:00
+R14,时间倒挂,orders,3123,O202606651#1,order_date=2026-07-17 created_at=2026-07-15 08:28:00
+R14,时间倒挂,orders,3335,O202607155#1,order_date=2026-08-02 created_at=2026-07-31 21:59:00
+R20,非正数量/单价/实付,orders,4,O202601899#1,quantity=3 unit_price=0.0 pay_amount=0.0
+R20,非正数量/单价/实付,orders,36,O202616690#1,quantity=0 unit_price=747.1 pay_amount=0.0
+R20,非正数量/单价/实付,orders,38,O202517862#1,quantity=-1 unit_price=1432.46 pay_amount=-1060.02
+R20,非正数量/单价/实付,orders,46,O202515067#1,quantity=-1 unit_price=57.92 pay_amount=-41.7
+R20,非正数量/单价/实付,orders,110,O202515409#2,quantity=0 unit_price=842.99 pay_amount=0.0
+R20,非正数量/单价/实付,orders,118,O202507219#1,quantity=4 unit_price=1858.77 pay_amount=-3717.54
+R20,非正数量/单价/实付,orders,123,O202515813#2,quantity=0 unit_price=1759.92 pay_amount=0.0
+R20,非正数量/单价/实付,orders,137,O202612648#1,quantity=0 unit_price=440.44 pay_amount=0.0
+R20,非正数量/单价/实付,orders,152,O202605496#1,quantity=-1 unit_price=2355.47 pay_amount=-2284.81
+R20,非正数量/单价/实付,orders,154,O202506046#1,quantity=2 unit_price=-2794.39 pay_amount=-3912.15
+R20,非正数量/单价/实付,orders,176,O202604772#1,quantity=0 unit_price=53.84 pay_amount=0.0
+R20,非正数量/单价/实付,orders,196,O202508976#1,quantity=1 unit_price=1712.17 pay_amount=-856.09
+R20,非正数量/单价/实付,orders,233,O202606597#2,quantity=0 unit_price=1686.3 pay_amount=0.0
+R20,非正数量/单价/实付,orders,241,O202512481#2,quantity=4 unit_price=918.83 pay_amount=-1837.66
+R20,非正数量/单价/实付,orders,248,O202603325#2,quantity=-1 unit_price=2730.64 pay_amount=-2457.58
+R20,非正数量/单价/实付,orders,259,O202614876#1,quantity=-1 unit_price=153.01 pay_amount=-128.53
+R20,非正数量/单价/实付,orders,263,O202603645#1,quantity=0 unit_price=544.43 pay_amount=0.0
+R20,非正数量/单价/实付,orders,294,O202503159#1,quantity=3 unit_price=0.0 pay_amount=0.0
+R20,非正数量/单价/实付,orders,308,O202510751#1,quantity=-1 unit_price=1090.69 pay_amount=-970.71
+R20,非正数量/单价/实付,orders,365,O202511373#1,quantity=1 unit_price=55.98 pay_amount=-27.99
+R20,非正数量/单价/实付,orders,482,O202604306#1,quantity=2 unit_price=1997.09 pay_amount=-1997.09
+R20,非正数量/单价/实付,orders,505,O202507341#1,quantity=0 unit_price=469.41 pay_amount=0.0
+R20,非正数量/单价/实付,orders,511,O202505483#2,quantity=1 unit_price=217.25 pay_amount=-108.62
+R20,非正数量/单价/实付,orders,530,O202511830#2,quantity=2 unit_price=0.0 pay_amount=0.0
+R20,非正数量/单价/实付,orders,533,O202507325#1,quantity=3 unit_price=2940.01 pay_amount=-4410.02
+R20,非正数量/单价/实付,orders,582,O202604215#3,quantity=-1 unit_price=327.28 pay_amount=-245.46
+R20,非正数量/单价/实付,orders,621,O202600981#1,quantity=-1 unit_price=2577.81 pay_amount=-2526.25
+R20,非正数量/单价/实付,orders,632,O202511044#2,quantity=0 unit_price=2889.67 pay_amount=0.0
+R20,非正数量/单价/实付,orders,669,O202603011#1,quantity=0 unit_price=2525.32 pay_amount=0.0
+R20,非正数量/单价/实付,orders,698,O202609920#1,quantity=-1 unit_price=115.55 pay_amount=-94.75
+R15,退款单无法关联订单行,refunds,187,RF00186,关联键=O202695283#1
+R15,退款单无法关联订单行,refunds,188,RF00187,关联键=O202697099#1
+R15,退款单无法关联订单行,refunds,189,RF00188,关联键=O202696174#1
+R15,退款单无法关联订单行,refunds,190,RF00189,关联键=O202698134#1
+R15,退款单无法关联订单行,refunds,191,RF00190,关联键=O202692423#1
+R15,退款单无法关联订单行,refunds,192,RF00191,关联键=O202694857#1
+R15,退款单无法关联订单行,refunds,193,RF00192,关联键=O202697517#1
+R15,退款单无法关联订单行,refunds,194,RF00193,关联键=O202693921#1
+R15,退款单无法关联订单行,refunds,195,RF00194,关联键=O202693438#1
+R15,退款单无法关联订单行,refunds,196,RF00195,关联键=O202695556#1
+R15,退款单无法关联订单行,refunds,197,RF00196,关联键=O202692345#1
+R15,退款单无法关联订单行,refunds,198,RF00197,关联键=O202697637#1
+R15,退款单无法关联订单行,refunds,199,RF00198,关联键=O202695349#1
+R15,退款单无法关联订单行,refunds,200,RF00199,关联键=O202691619#1
+R15,退款单无法关联订单行,refunds,201,RF00200,关联键=O202697888#1
+R16,退款金额超过原行实付,refunds,2,RF00001,退款1240.61>实付992.49
+R16,退款金额超过原行实付,refunds,3,RF00002,退款3149.41>实付2519.53
+R16,退款金额超过原行实付,refunds,4,RF00003,退款2904.80>实付2323.84
+R18,偏好渠道为空,customers,2,C00001,prefer_channel=''
+R18,偏好渠道为空,customers,4,C00003,prefer_channel=''
+R18,偏好渠道为空,customers,5,C00004,prefer_channel=''
+R18,偏好渠道为空,customers,7,C00006,prefer_channel=''
+R18,偏好渠道为空,customers,9,C00008,prefer_channel=''
+R18,偏好渠道为空,customers,10,C00009,prefer_channel=''
+R18,偏好渠道为空,customers,12,C00011,prefer_channel=''
+R18,偏好渠道为空,customers,13,C00012,prefer_channel=''
+R18,偏好渠道为空,customers,14,C00013,prefer_channel=''
+R18,偏好渠道为空,customers,16,C00015,prefer_channel=''
+R18,偏好渠道为空,customers,17,C00016,prefer_channel=''
+R18,偏好渠道为空,customers,21,C00020,prefer_channel=''
+R18,偏好渠道为空,customers,22,C00021,prefer_channel=''
+R18,偏好渠道为空,customers,27,C00026,prefer_channel=''
+R18,偏好渠道为空,customers,28,C00027,prefer_channel=''
+R18,偏好渠道为空,customers,29,C00028,prefer_channel=''
+R18,偏好渠道为空,customers,32,C00031,prefer_channel=''
+R18,偏好渠道为空,customers,34,C00033,prefer_channel=''
+R18,偏好渠道为空,customers,37,C00036,prefer_channel=''
+R18,偏好渠道为空,customers,42,C00041,prefer_channel=''
+R18,偏好渠道为空,customers,47,C00046,prefer_channel=''
+R18,偏好渠道为空,customers,49,C00048,prefer_channel=''
+R18,偏好渠道为空,customers,52,C00051,prefer_channel=''
+R18,偏好渠道为空,customers,57,C00056,prefer_channel=''
+R18,偏好渠道为空,customers,58,C00057,prefer_channel=''
+R18,偏好渠道为空,customers,62,C00061,prefer_channel=''
+R18,偏好渠道为空,customers,67,C00066,prefer_channel=''
+R18,偏好渠道为空,customers,72,C00071,prefer_channel=''
+R18,偏好渠道为空,customers,74,C00073,prefer_channel=''
+R18,偏好渠道为空,customers,77,C00076,prefer_channel=''
+R19,退款日期晚于基准日,refunds,7,RF00006,refund_date=2026-12-08
+R19,退款日期晚于基准日,refunds,21,RF00020,refund_date=2027-02-05
+R19,退款日期晚于基准日,refunds,27,RF00026,refund_date=2026-12-17
+R19,退款日期晚于基准日,refunds,77,RF00076,refund_date=2026-12-15
+R19,退款日期晚于基准日,refunds,88,RF00087,refund_date=2026-12-11
+R19,退款日期晚于基准日,refunds,125,RF00124,refund_date=2026-12-17
+R19,退款日期晚于基准日,refunds,129,RF00128,refund_date=2027-08-03
+R19,退款日期晚于基准日,refunds,134,RF00133,refund_date=2026-12-15
+R19,退款日期晚于基准日,refunds,143,RF00142,refund_date=2026-12-18
+R19,退款日期晚于基准日,refunds,152,RF00151,refund_date=2027-01-11
+R19,退款日期晚于基准日,refunds,157,RF00156,refund_date=2026-12-04
+R19,退款日期晚于基准日,refunds,158,RF00157,refund_date=2026-12-28

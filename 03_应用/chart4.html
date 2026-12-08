@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>chart</title><div class="page">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;font-family:"Microsoft YaHei","SimHei",sans-serif;color:#1f2937}
+.page{width:1200px;padding:26px 30px 18px}
+h1{font-size:22px;margin:0 0 4px}.sub{font-size:13px;color:#64748b;margin:0 0 16px}
+.cap{font-size:13px;color:#475569;line-height:1.7;border-top:1px solid #e2e8f0;padding-top:10px;margin-top:10px}
+svg{width:1140px;height:auto;display:block}
+</style>
+<h1>图4　渠道取值分布与 v2 映射去向</h1>
+<p class="sub">统计口径：v1 原始 orders.channel 全部 7 种写法，按 channel_map.csv 映射；灰色条为被规范化写法，合计 1587 行</p>
+<svg viewBox="0 0 1140 430" xmlns="http://www.w3.org/2000/svg"><rect width="1140" height="430" fill="#fff"/>
+<text x="220" y="34" font-size="13" fill="#64748b">原始写法</text><text x="780" y="34" font-size="13" fill="#64748b">行数</text><text x="1000" y="34" font-size="13" fill="#64748b">映射后标准值</text>
+<text x="210" y="80" text-anchor="end" font-size="14" fill="#334155">'线上'</text><rect x="220" y="64" width="750.0" height="24" fill="#2563eb" rx="2"/><text x="978.0" y="82" font-size="13" fill="#334155">10351</text><text x="1000" y="82" font-size="13" fill="#64748b">→ 线上</text><text x="210" y="124" text-anchor="end" font-size="14" fill="#334155">'线下'</text><rect x="220" y="108" width="536.5" height="24" fill="#2563eb" rx="2"/><text x="764.5" y="126" font-size="13" fill="#334155">7404</text><text x="1000" y="126" font-size="13" fill="#64748b">→ 线下</text><text x="210" y="168" text-anchor="end" font-size="14" fill="#334155">'小程序'</text><rect x="220" y="152" width="393.2" height="24" fill="#2563eb" rx="2"/><text x="621.2" y="170" font-size="13" fill="#334155">5427</text><text x="1000" y="170" font-size="13" fill="#64748b">→ 小程序</text><text x="210" y="212" text-anchor="end" font-size="14" fill="#334155">'电商'</text><rect x="220" y="196" width="89.0" height="24" fill="#2563eb" rx="2"/><text x="317.0" y="214" font-size="13" fill="#334155">1228</text><text x="1000" y="214" font-size="13" fill="#64748b">→ 电商</text><text x="210" y="256" text-anchor="end" font-size="14" fill="#334155">'线上商城'</text><rect x="220" y="240" width="58.6" height="24" fill="#94a3b8" rx="2"/><text x="286.6" y="258" font-size="13" fill="#334155">809</text><text x="1000" y="258" font-size="13" fill="#64748b">→ 线上</text><text x="210" y="300" text-anchor="end" font-size="14" fill="#334155">'小程序'</text><rect x="220" y="284" width="37.2" height="24" fill="#2563eb" rx="2"/><text x="265.2" y="302" font-size="13" fill="#334155">514</text><text x="1000" y="302" font-size="13" fill="#64748b">→ 小程序</text><text x="210" y="344" text-anchor="end" font-size="14" fill="#334155">'OFFLINE'</text><rect x="220" y="328" width="19.1" height="24" fill="#94a3b8" rx="2"/><text x="247.1" y="346" font-size="13" fill="#334155">264</text><text x="1000" y="346" font-size="13" fill="#64748b">→ 线下</text>
+<text x="220" y="418" font-size="13" fill="#64748b">单位：行</text></svg>
+<p class="cap">图注：7 种原始写法中，线上商城（809）、OFFLINE（264）、“小程序 ”带尾空格（514）共 1587 行被映射。映射后 R08 命中归零，但这是口径统一的结果，不是源表质量问题消失。该图直接支持“历史结论被推翻”的判定。</p></div></html>
